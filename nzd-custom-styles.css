@@ -1,0 +1,148 @@
+/* -----------------------------------------------------
+   General Styles
+----------------------------------------------------- */
+
+body {
+	font-family: "Inter", sans-serif;
+	color: #213E50;
+}
+
+/* Small heading above main title (e.g., “About Us”) */
+#about-us-heading {
+	font-weight: 400;
+	font-style: normal;
+	font-size: .8rem;
+	margin-bottom: 5px;
+	color: #F9855D;
+}
+
+/* Main tagline text under About Us heading */
+#tagline-text {
+	font-weight: 600;
+	font-style: normal;
+	font-size: 1.5rem;
+}
+
+/* Remove default top margin for taglines placed inside divs */
+#tagline-text div h1 {
+	margin-top: 0;
+}
+
+/* Fix row height for WPBakery rows without padding (Hero image container) */
+.vc_row.vc_row-no-padding .vc_column-inner {
+    height: 588px !important;
+}
+
+/* Section heading for “Our People” area */
+#our-people-heading h1 {
+    margin-top: 0;
+    font-size: 2.3em;
+}
+
+/* -----------------------------------------------------
+   Team Members Grid
+----------------------------------------------------- */
+
+/* Responsive grid layout for team members */
+.team-members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+/* Individual team member card */
+.team-member {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    box-sizing: border-box;
+    border: 1px solid #F0F0F0;
+}
+
+/* Team member image styling */
+.member-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 450px;
+}
+
+/* Container for text details inside the card */
+.member-info {
+	padding: 0px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Member name / title */
+.member-name {
+    font-size: 1.7em;
+    margin-bottom: 2.5px;
+}
+
+/* Name link styling */
+.member-name a {
+    color: #213E50;
+    text-decoration: none;
+}
+
+/* Member qualifications (below name) */
+.member-qualifications {
+	margin-top: 2.5px;
+}
+
+/* Job position or department name */
+.member-position {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: .9em;
+    color: #F9855D;
+}
+
+/* Contact phone number */
+.member-phone {
+    font-size: .7em;
+    font-weight: 300;
+}
+
+/* “Read Bio” link positioning */
+.read-bio {
+    margin-top: auto;
+    align-self: flex-end;
+}
+
+/* “Read Bio” link styling with icon */
+.read-bio a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: #F9855D;
+    font-size: .8em;
+}
+
+/* -----------------------------------------------------
+   Responsive Styles
+----------------------------------------------------- */
+
+/* Tablet and medium screens (768px and up) */
+@media (min-width: 768px) {
+    #our-people-heading h1 {
+        margin-top: 50px;
+        font-size: 2.8em;
+    }
+}
+
+/* Larger desktop screens (992px and up) */
+@media (min-width: 992px) {
+  /* Responsive scaling for About Us heading */
+  #about-us-heading {
+    font-size: clamp(5px, 1.5vw, 20px) !important;
+  }
+
+  /* Responsive scaling for tagline text */
+  #tagline-text {
+    font-size: clamp(5px, 2.5vw, 35px) !important;
+  }
+}
